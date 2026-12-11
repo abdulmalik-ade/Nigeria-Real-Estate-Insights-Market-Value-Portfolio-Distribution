@@ -50,6 +50,6 @@ In the building type breakdown, two records appear under `Semi Detached` (withou
 
 ## Author
 
-Abdulmalik Tajudeen (CodeCipherHQ)  
+Abdulmalik Tajudeen
 GitHub: https://github.com/abdulmalik-ade  
 LinkedIn: https://www.linkedin.com/in/abdulmalik-tajudeen-86602b38b/
